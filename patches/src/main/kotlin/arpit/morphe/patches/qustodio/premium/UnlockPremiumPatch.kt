@@ -22,15 +22,23 @@ private val MAIN_BUNDLE = Regex("""^assets/www/static/js/main\.[0-9a-f]+\.js$"""
  * - upgrade/paywall prompts, trial and free-plan top bars, and conversion elements;
  * - local device/profile limit modals and premium badges.
  *
+ * It also intercepts the backend's per-feature statuses from
+ * `GET v2/accounts/{uid}/features`: any `requires_upgrade` status is rewritten to `available`
+ * in the client, so premium configuration/rules surfaces the backend still flags as upgrade-only
+ * are rendered and reachable. `not_available` is left as-is because it marks features that do not
+ * exist on this build/platform.
+ *
  * Play Billing is not touched and no purchase is faked. Everything Qustodio's backend decides
  * for paying accounts — the real account plan, premium-only reports/data payloads, rule
- * execution and server limits — remains authoritative, and this patch does not change it.
+ * execution and server limits — remains authoritative, and a server refusal can still cause the
+ * app's premium requests to fail or return empty data.
  */
 @Suppress("unused")
 val unlockPremiumPatch = rawResourcePatch(
     name = "Unlock Premium",
-    description = "Reports the account as Qustodio Premium Complete to the app's React bundle, " +
-        "unlocking the premium surfaces the app decides on-device (upgrade/paywall prompts, " +
+    description = "Reports the account as Qustodio Premium Complete to the app's React bundle " +
+        "and turns the backend's `requires_upgrade` feature statuses into `available` locally, " +
+        "unlocking the premium surfaces the app renders from them (upgrade/paywall prompts, " +
         "feature blocks for AI alerts, social monitoring, calls/messages, YouTube rules, app " +
         "time limits, saved-place alerts and routines, plus local device/profile limits and " +
         "badges). Data and actions Qustodio serves only to paid accounts from its backend can " +
