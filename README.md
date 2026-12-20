@@ -30,7 +30,7 @@ Click here to add these patches to Morphe: https://morphe.software/add-source?gi
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.8.1](https://github.com/Parideboy/morphe-patch-bundle/releases/tag/v1.8.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;8 patches total
+> **[v1.9.0-dev.1](https://github.com/Parideboy/morphe-patch-bundle/releases/tag/v1.9.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;9 patches total
 <details open>
 <summary>📦 Tractive&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
@@ -59,6 +59,21 @@ Click here to add these patches to Morphe: https://morphe.software/add-source?gi
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Unlock PRO](#unlock-pro) | Reports the ULTIMATE plan to the app's own subscription mapper, unlocking the PRO surfaces it decides on-device (PRO badge, paywall bypass, ad-free layout, online one-click-app list, crash-data and mileage-check sheets). Credits and anything the OBDeleven backend executes for paying accounts still need a real subscription. |  |
+
+</details>
+
+<details open>
+<summary>📦 Qustodio&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 182.43.0 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Unlock Premium](#unlock-premium) | Reports the account as Qustodio Premium Complete to the app's React bundle, unlocking the premium surfaces the app decides on-device (upgrade/paywall prompts, feature blocks for AI alerts, social monitoring, calls/messages, YouTube rules, app time limits, saved-place alerts and routines, plus local device/profile limits and badges). Data and actions Qustodio serves only to paid accounts from its backend can still stay locked. |  |
 
 </details>
 

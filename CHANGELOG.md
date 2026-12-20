@@ -1,3 +1,10 @@
+## [1.9.0-dev.1](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.8.1...v1.9.0-dev.1) (2026-12-20)
+
+### ✨ New Features
+
+* **qustodio:** add Unlock Premium patch for 182.43.0 ([585105a](https://github.com/Parideboy/morphe-patch-bundle/commit/585105ab99530f8e843967bc1fed99c2af09f539))
+* **radarbot:** list premium in Morphe via a root-module notice patch ([dc5b33a](https://github.com/Parideboy/morphe-patch-bundle/commit/dc5b33a9d47af0bdbdbd8cc8ffebe4ab29edf961))
+
 ## [1.8.1](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.8.0...v1.8.1) (2026-12-18)
 
 ### 🐛 Bug Fixes
