@@ -1,3 +1,9 @@
+## [1.8.2](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.8.1...v1.8.2) (2026-12-21)
+
+### 🐛 Bug Fixes
+
+* **deps:** update Morphe libraries, Gradle, npm tooling, and dependency automation ([34e05a5](https://github.com/Parideboy/morphe-patch-bundle/commit/34e05a5136496126e5b1ab93d5feb693410a6b8d))
+
 ## [1.9.0-dev.1](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.8.1...v1.9.0-dev.1) (2026-12-20)
 
 ### ✨ New Features
