@@ -1,3 +1,11 @@
+## [1.10.0](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.9.0...v1.10.0) (2026-12-21)
+
+### ✨ New Features
+
+* **targapp:** support 4.11.0 ([8065251](https://github.com/Parideboy/morphe-patch-bundle/commit/8065251a2fe9ffb461ea3023ae86994545a876fe))
+* **tovo:** support 2.1.0 ([8b965a8](https://github.com/Parideboy/morphe-patch-bundle/commit/8b965a8f1ebaad83936b518e578f7175508300bc))
+* **tovo:** support 2.1.0 ([2839152](https://github.com/Parideboy/morphe-patch-bundle/commit/2839152fe512f732a561e73c1fd808f4b48d0bb8))
+
 ## [1.9.0](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.8.2...v1.9.0) (2026-12-21)
 
 ### 🐛 Bug Fixes
