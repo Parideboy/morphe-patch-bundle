@@ -12,13 +12,14 @@ object Constants {
         // (base + config.arm64_v8a + en/it + xxhdpi); the base APK alone is not installable.
         apkFileType = ApkFileType.APKS,
         appIconColor = 0x0D1B2A,
-        // versionName of the APKS bundle (versionCodes 80-82). RevenueCat's
-        // `hybridcommon` keeps its class and method names unminified across the whole
-        // 4.10.x line, so one fingerprint covers every build.
+        // versionName of the APKS bundle (versionCodes 80-82, 113). 4.10.3 switched R8 to
+        // whole-dex class renaming and inlined the hybridcommon mappers; the patch falls back
+        // to a string-anchored fingerprint for that build.
         targets = listOf(
             AppTarget(version = "4.10.0"),
             AppTarget(version = "4.10.1"),
-            AppTarget(version = "4.10.2")
+            AppTarget(version = "4.10.2"),
+            AppTarget(version = "4.10.3")
         )
     )
 }
