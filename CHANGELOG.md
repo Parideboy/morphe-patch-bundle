@@ -1,3 +1,9 @@
+## [1.10.1-dev.1](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.10.0...v1.10.1-dev.1) (2026-12-21)
+
+### 🐛 Bug Fixes
+
+* **qustodio:** render maps with Google Maps JS API without root mount ([efc7942](https://github.com/Parideboy/morphe-patch-bundle/commit/efc7942f959f3a55012fa9c584e0a6ab52a3d402))
+
 ## [1.10.0](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.9.0...v1.10.0) (2026-12-21)
 
 ### ✨ New Features

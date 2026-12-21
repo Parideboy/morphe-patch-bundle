@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-21T22:17:53",
-  "description": "## [1.10.0](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.9.0...v1.10.0) (2026-12-21)\n\n### ✨ New Features\n\n* **targapp:** support 4.11.0 ([8065251](https://github.com/Parideboy/morphe-patch-bundle/commit/8065251a2fe9ffb461ea3023ae86994545a876fe))\n* **tovo:** support 2.1.0 ([8b965a8](https://github.com/Parideboy/morphe-patch-bundle/commit/8b965a8f1ebaad83936b518e578f7175508300bc))\n* **tovo:** support 2.1.0 ([2839152](https://github.com/Parideboy/morphe-patch-bundle/commit/2839152fe512f732a561e73c1fd808f4b48d0bb8))",
-  "download_url": "https://github.com/Parideboy/morphe-patch-bundle/releases/download/v1.10.0/patches-1.10.0.mpp",
+  "created_at": "2026-12-21T23:01:42",
+  "description": "## [1.10.1-dev.1](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.10.0...v1.10.1-dev.1) (2026-12-21)\n\n### 🐛 Bug Fixes\n\n* **qustodio:** render maps with Google Maps JS API without root mount ([efc7942](https://github.com/Parideboy/morphe-patch-bundle/commit/efc7942f959f3a55012fa9c584e0a6ab52a3d402))",
+  "download_url": "https://github.com/Parideboy/morphe-patch-bundle/releases/download/v1.10.1-dev.1/patches-1.10.1-dev.1.mpp",
   "signature_download_url": "",
-  "version": "1.10.0"
+  "version": "1.10.1-dev.1"
 }
