@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-21T14:49:24",
-  "description": "## [1.9.0-dev.2](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.9.0-dev.1...v1.9.0-dev.2) (2026-12-21)\n\n### 🐛 Bug Fixes\n\n* **deps:** update Morphe libraries, Gradle, npm tooling, and dependency automation ([34e05a5](https://github.com/Parideboy/morphe-patch-bundle/commit/34e05a5136496126e5b1ab93d5feb693410a6b8d))\n* **deps:** update Morphe libraries, Gradle, npm tooling, and dependency automation ([688652a](https://github.com/Parideboy/morphe-patch-bundle/commit/688652ad99e1f9120bd8a3b8cd9efeb5fdf3bd41))\n\n### ✨ New Features\n\n* **qustodio:** rewrite requires_upgrade feature statuses to available ([8d0d982](https://github.com/Parideboy/morphe-patch-bundle/commit/8d0d982a86a9d04715fd7b5e8016ccda12feb36c))\n* **targapp:** support 4.10.3 ([5167cc6](https://github.com/Parideboy/morphe-patch-bundle/commit/5167cc61f4dca16a8808976e9337941e1937c724))",
-  "download_url": "https://github.com/Parideboy/morphe-patch-bundle/releases/download/v1.9.0-dev.2/patches-1.9.0-dev.2.mpp",
+  "created_at": "2026-12-21T14:54:29",
+  "description": "## [1.9.0](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.8.2...v1.9.0) (2026-12-21)\n\n### 🐛 Bug Fixes\n\n* **deps:** update Morphe libraries, Gradle, npm tooling, and dependency automation ([688652a](https://github.com/Parideboy/morphe-patch-bundle/commit/688652ad99e1f9120bd8a3b8cd9efeb5fdf3bd41))\n\n### ✨ New Features\n\n* **qustodio:** add Unlock Premium patch for 182.43.0 ([585105a](https://github.com/Parideboy/morphe-patch-bundle/commit/585105ab99530f8e843967bc1fed99c2af09f539))\n* **qustodio:** rewrite requires_upgrade feature statuses to available ([8d0d982](https://github.com/Parideboy/morphe-patch-bundle/commit/8d0d982a86a9d04715fd7b5e8016ccda12feb36c))\n* **radarbot:** list premium in Morphe via a root-module notice patch ([dc5b33a](https://github.com/Parideboy/morphe-patch-bundle/commit/dc5b33a9d47af0bdbdbd8cc8ffebe4ab29edf961))\n* **targapp:** support 4.10.3 ([5167cc6](https://github.com/Parideboy/morphe-patch-bundle/commit/5167cc61f4dca16a8808976e9337941e1937c724))",
+  "download_url": "https://github.com/Parideboy/morphe-patch-bundle/releases/download/v1.9.0/patches-1.9.0.mpp",
   "signature_download_url": "",
-  "version": "1.9.0-dev.2"
+  "version": "1.9.0"
 }
