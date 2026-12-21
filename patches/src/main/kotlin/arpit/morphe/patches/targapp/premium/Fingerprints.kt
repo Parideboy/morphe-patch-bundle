@@ -43,11 +43,12 @@ object EntitlementsMapperFingerprint : Fingerprint(
  * Matches `CustomerInfoMapperKt.map(CustomerInfo)` in builds where R8 renamed and
  * inlined the `hybridcommon` mappers (Targapp 4.10.3+, versionCode 113).
  *
- * In 4.10.3 the whole dex is name-obfuscated (`r8-map-id-…`) and
+ * Since 4.10.3 the whole dex is name-obfuscated (`r8-map-id-…`) and
  * `EntitlementInfosMapperKt.map` is inlined into `CustomerInfoMapperKt.map`, which
  * becomes a single static `Map` method receiving the CustomerInfo and referencing
- * the bridge keys below (`smali/fv8.smali E(Lxh1;)Ljava/util/Map;`).
- * Anchored on the key strings so R8 renaming does not matter.
+ * the bridge keys below (`fv8.E` in 4.10.3, `dxc.c` in 4.11.0). Anchored on the key
+ * strings so R8 renaming does not matter; the patch finds the entitlements map
+ * register dynamically.
  */
 object CustomerInfoMapFingerprint : Fingerprint(
     custom = { method, _ ->
