@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-18T19:40:37",
-  "description": "## [1.8.1](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.8.0...v1.8.1) (2026-12-18)\n\n### 🐛 Bug Fixes\n\n* **tovo:** speedSeconds is seconds per integer m/s, and device wins the merge when it has as many drives ([b8e0f36](https://github.com/Parideboy/morphe-patch-bundle/commit/b8e0f363291be2578a135c9435b58654c9e88a44))",
-  "download_url": "https://github.com/Parideboy/morphe-patch-bundle/releases/download/v1.8.1/patches-1.8.1.mpp",
+  "created_at": "2026-12-21T14:09:15",
+  "description": "## [1.8.2](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.8.1...v1.8.2) (2026-12-21)\n\n### 🐛 Bug Fixes\n\n* **deps:** update Morphe libraries, Gradle, npm tooling, and dependency automation ([34e05a5](https://github.com/Parideboy/morphe-patch-bundle/commit/34e05a5136496126e5b1ab93d5feb693410a6b8d))",
+  "download_url": "https://github.com/Parideboy/morphe-patch-bundle/releases/download/v1.8.2/patches-1.8.2.mpp",
   "signature_download_url": "",
-  "version": "1.8.1"
+  "version": "1.8.2"
 }
