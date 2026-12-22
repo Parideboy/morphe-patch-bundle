@@ -1,3 +1,9 @@
+## [1.10.1](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.10.0...v1.10.1) (2026-12-22)
+
+### 🚀 Updated App Support
+
+* **macrofactor:** support 5.8.17 ([de6e43e](https://github.com/Parideboy/morphe-patch-bundle/commit/de6e43e92e36df42daeab5a36cca0fa5326b45b6))
+
 ## [1.10.0](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.9.0...v1.10.0) (2026-12-21)
 
 ### ✨ New Features
