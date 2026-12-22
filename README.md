@@ -73,7 +73,7 @@ Click here to add these patches to Morphe: https://morphe.software/add-source?gi
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
-| [Unlock Premium](#unlock-premium) | Reports the account as Qustodio Premium Complete to the app's React bundle and turns the backend's `requires_upgrade` feature statuses into `available` locally, unlocking the premium surfaces the app renders from them (upgrade/paywall prompts, feature blocks for AI alerts, social monitoring, calls/messages, YouTube rules, app time limits, saved-place alerts and routines, plus local device/profile limits and badges). Data and actions Qustodio serves only to paid accounts from its backend can still stay locked. |  |
+| [Unlock Premium](#unlock-premium) | Reports the account as Qustodio Premium Complete to the app's React bundle and turns the backend's `requires_upgrade` feature statuses into `available` locally, unlocking the premium surfaces the app renders from them (upgrade/paywall prompts, feature blocks for AI alerts, social monitoring, calls/messages, YouTube rules, app time limits, saved-place alerts and routines, plus local device/profile limits and badges). Maps use the Google Maps JavaScript API already loaded by the app, so the certificate-restricted native Maps key no longer turns them black on a re-signed install. Data and actions Qustodio serves only to paid accounts from its backend can still stay locked. |  |
 
 </details>
 
