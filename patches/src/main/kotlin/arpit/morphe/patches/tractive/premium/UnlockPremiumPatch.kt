@@ -1,5 +1,6 @@
 package arpit.morphe.patches.tractive.premium
 
+import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.extensions.InstructionExtensions.replaceInstructions
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.bytecodePatch
@@ -28,6 +29,13 @@ import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
  *
  * Play Billing is not touched and no purchase is faked: the account still shows the real (empty)
  * subscription, and restore-purchases stays truthful.
+ *
+ * 4. `TrackerPaymentActivationStatusResponse` — the server's per-tracker activation answer. The
+ *    plan-selection screen shown right after connecting a GPS comes from this response: the
+ *    activation flow keeps trackers whose `already_activated_by_me` is not `true` and opens the
+ *    web activation page. The constructor is rewritten to report `status = "SUBSCRIBED"` and
+ *    `isAlreadyActivatedByMe = true`, so the app treats the connected tracker as already activated
+ *    instead of opening the plan picker.
  *
  * Everything Tractive serves only to paying accounts from its backend — the live-tracking session
  * token, historical positions outside the free window, server-computed activity — still comes from
@@ -93,5 +101,18 @@ val unlockPremiumPatch = bytecodePatch(
         } ?: throw PatchException("premium count mapper no longer branches on the count")
         val flag = (instructions[branchIndex] as OneRegisterInstruction).registerA
         mapper.replaceInstructions(branchIndex, "const/4 v$flag, 0x1")
+
+        // `TrackerPaymentActivationStatusResponse(status, modelNumber, hwEdition, isAlreadyActivatedByMe)`:
+        // overwrite the `status` and `isAlreadyActivatedByMe` parameters at entry, before the null
+        // check and the field stores run. The constructor has `.locals 0`, so `p1` and `p4` are the
+        // parameter registers themselves and no extra local is needed.
+        val activationInit = ActivationStatusResponseInitFingerprint.method
+        activationInit.addInstructions(
+            0,
+            """
+                const-string p1, "SUBSCRIBED"
+                sget-object p4, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+            """.trimIndent(),
+        )
     }
 }
