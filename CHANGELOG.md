@@ -1,3 +1,9 @@
+## [1.10.1-dev.2](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.10.1-dev.1...v1.10.1-dev.2) (2027-01-01)
+
+### 🐛 Bug Fixes
+
+* **tractive:** support 26.52.0 and skip the activation plan picker ([7f88592](https://github.com/Parideboy/morphe-patch-bundle/commit/7f88592529133581f38a8a5358be4c725e4609d0))
+
 ## [1.10.1-dev.1](https://github.com/Parideboy/morphe-patch-bundle/compare/v1.10.0...v1.10.1-dev.1) (2026-12-21)
 
 ### 🐛 Bug Fixes
